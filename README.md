@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/header-mobile-still.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg"/>
   <img src="./assets/header.svg" width="100%" alt="Glenvio Regalito Rahardjo. Still learning. Always building. Aspiring AI Engineer · Security-minded Builder."/>
 </picture>
@@ -17,6 +19,8 @@ I'm **Glenvio Regalito Rahardjo**, a final-year Computer and Network Engineering
 I'm interested in local AI, useful software, and the engineering that makes an experiment reliable. I also build alongside a small team at **[Enklav Cybernetics](https://github.com/enklav-cybernetics)**, exploring where AI and security can help solve practical problems.
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/whoami-mobile-still.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/whoami-still.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/whoami-mobile.svg"/>
   <img src="./assets/whoami.svg" width="100%" alt="profile.py: Glenvio, learning AI Engineering with a security-minded approach. Status: learning by building."/>
 </picture>
@@ -61,7 +65,10 @@ A segmented IoT network lab using **MikroTik**, **ESP32**, **MQTT**, and **Wazuh
 
 <sub>SCHOOL PROJECT · [Project notes](https://www.linkedin.com/feed/update/urn:li:activity:7491359722751541248/)</sub>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/divider-still.svg"/>
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</picture>
 
 ## 03 / What I'm learning next
 
@@ -93,7 +100,10 @@ Project experience also includes **PyTorch, TensorFlow Lite, ESP32, MQTT, Git, a
 
 `Local LLMs` · `RAG` · `Embeddings` · `AI agents` · `Model evaluation` · `Backend APIs`
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/divider-still.svg"/>
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</picture>
 
 ## 05 / A security-minded foundation
 
@@ -159,7 +169,10 @@ Those experiences continue to shape how I communicate, collaborate, and think ab
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/divider-still.svg"/>
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</picture>
 
 ## 07 / Development activity
 
@@ -183,6 +196,8 @@ I'm early in this transition, and I'd like this workspace to show the process: u
 If you're learning or building in a similar direction, [say hello](mailto:glenviorahardjo29@gmail.com).
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/footer-mobile-still.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer-still.svg"/>
   <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg"/>
   <img src="./assets/footer.svg" width="100%" alt="Build with curiosity. Learn with humility. A work in progress, by design."/>
 </picture>

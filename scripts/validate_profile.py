@@ -29,6 +29,15 @@ def validate():
                 referenced.add(path)
     for path in svgs:
         source = path.read_text(encoding="utf-8")
+        if "@keyframes" in source and "prefers-reduced-motion: reduce" not in source:
+            errors.append(f"Missing reduced-motion fallback: {path.name}")
+        if "@keyframes" in source:
+            still = path.with_name(path.stem + "-still.svg")
+            expected = re.sub(r"<style>.*?</style>\s*", "", source, flags=re.DOTALL)
+            if not still.is_file() or still.read_text(encoding="utf-8").strip() != expected.strip():
+                errors.append(f"Static fallback is missing or out of sync: {path.name}")
+        if re.search(r"@import|url\(\s*['\"]?(?!#)[^\s)]", source, re.IGNORECASE):
+            errors.append(f"External CSS resource: {path.name}")
         try:
             root = ET.fromstring(source)
         except ET.ParseError as error:
