@@ -1,25 +1,27 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Glenvio Regalito Rahardjo, Offensive Security"/>
+<!-- Pastikan teks di dalam header.svg disesuaikan ke arah AI Engineering -->
+<img src="./assets/header.svg" width="100%" alt="Glenvio Regalito Rahardjo, Aspiring AI Engineer"/>
 
 <a href="https://github.com/wh1techapel">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=E80014&center=true&vCenter=true&width=640&height=42&lines=Recon+%E2%86%92+Exploit+%E2%86%92+Report.+Repeat.;Web+Pentesting+%7C+Vulnerability+Assessment;Every+system+has+a+tell.+I+read+it.;Documenting+every+case%2C+even+the+failed+ones." alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=E80014&center=true&vCenter=true&width=640&height=42&lines=Building+AI+systems%2C+one+experiment+at+a+time.;LLM+Workflows+%7C+Local+AI+%7C+Security-First+Mindset;Vocational+Student+learning+AI+Engineering+from+scratch.;Documenting+every+build%2C+even+the+broken+ones." alt="Typing intro"/>
 </a>
 
 <p>
   <a href="https://www.linkedin.com/in/glenvio-rahardjo/"><img src="./assets/badges/linkedin.svg" height="28" alt="LinkedIn"/></a>
   <a href="mailto:glenviorahardjo29@gmail.com"><img src="./assets/badges/gmail.svg" height="28" alt="Email"/></a>
   <a href="https://www.instagram.com/rraahardjjo_/"><img src="./assets/badges/instagram.svg" height="28" alt="Instagram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=rahardjo-glenvio&label=CASE%20VIEWS&color=C00C1C&style=for-the-badge" alt="Profile views"/>
+  <!-- Pastikan username di komarev sama dengan username GitHub aktif Anda -->
+  <img src="https://komarev.com/ghpvc/?username=wh1techapel&label=PROFILE%20VIEWS&color=C00C1C&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<sub><i>"Though this be madness, yet there is method in't."</i> &nbsp;·&nbsp; Hamlet, Act II</sub>
+<sub><i>"What I cannot create, I do not understand."</i> &nbsp;·&nbsp; Richard Feynman</sub>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
-## I. The Subject
+## I. About Me
 
 <div align="center">
   <img src="./assets/whoami.svg" width="92%" alt="whoami terminal"/>
@@ -27,60 +29,72 @@
 
 <br/>
 
-Grade XII student at **SMK Telkom Purwokerto** (TJKT, Cyber Security track). I spend most of my time breaking web apps in legal labs, reporting real vulnerabilities through responsible disclosure, and building blue team tooling on the side so I understand both sides of the fight.
+Grade XII student at **SMK Telkom Purwokerto** (Computer & Network Engineering), currently pivoting my focus toward **AI Engineering**. 
 
-Still learning. Still getting things wrong. But consistent, and every case gets documented.
+Coming from a hands-on background in web security and network infrastructure, I am now learning how to design, build, and deploy practical AI systems—especially **local/on-premise LLM pipelines**, **agentic workflows**, and **machine learning applications** that work under real hardware constraints.
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
-
-## II. Field Records
-
-**Independent Security Researcher** &nbsp;·&nbsp; Responsible Disclosure &nbsp;·&nbsp; `Jun 2026 to present`
-
-- Found and reported vulnerabilities through coordinated disclosure to **RiauCSIRT, BandungCSIRT, CimahiCSIRT** and **BMKG-CSIRT**.
-- Wrote technical reports to support verification and remediation, keeping sensitive details out of every public post.
-- Public proof: [BMKG-CSIRT](https://www.linkedin.com/feed/update/urn:li:activity:7498971872986836992/) &nbsp;·&nbsp; [Cimahi-CSIRT](https://www.linkedin.com/feed/update/urn:li:activity:7503304239981424640/)
-
-**Project Lead & Security Developer** &nbsp;·&nbsp; Project Sentinel, SMK Telkom Purwokerto &nbsp;·&nbsp; `Mar 2026 to present`
-
-- Leading a five-person team building a SOC dashboard on **Wazuh SIEM** with real-time alert mapping to **MITRE ATT&CK**.
-- Built the threat data pipeline, Node.js API routing and the React.js dashboard integration.
-- Added a locally-run AI threat analyst component to help triage alerts. &nbsp;[Read more](https://www.linkedin.com/feed/update/urn:li:activity:7486952506011435010/)
-
-**IoT Shield** &nbsp;·&nbsp; Wazuh SIEM + MikroTik active response
-
-- Network monitoring with automated, tiered response to detect and mitigate attacks against IoT devices. &nbsp;[Read more](https://www.linkedin.com/feed/update/urn:li:activity:7491359722751541248/)
+I am still early in my AI journey and have a lot to learn, so I focus on building small working prototypes, reading documentation, and documenting what breaks along the way.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## III. Commendations
+## II. Engineering & AI Builds
 
-| Year | Record |
-| :--: | :----- |
-| 2026 | **3rd Place**, LKS Cyber Security, Kabupaten Banyumas &nbsp;·&nbsp; [Post](https://lnkd.in/p/eSdyEZrs) |
-| 2026 | **Top 1 Best Student**, Meta4sec "Are You Ready to Be a Pentester?" Batch 16 &nbsp;·&nbsp; [Post](https://lnkd.in/p/esPPEPzs) |
-| 2026 | **Certificate of Excellence**, Merdeka Siber Red Teaming & Offensive Security Batch 25 &nbsp;·&nbsp; [Post](https://lnkd.in/p/e5ga4WyX) |
-| 2026 | **Certificates of Appreciation**, RiauCSIRT, BandungCSIRT, CimahiCSIRT, BMKG-CSIRT |
-| 2025 | **Top 10 Finalist**, Piala Gubernur Jawa Tengah Cyber Security |
-| 2025 | **Top 21**, CSSC Amikom Yogyakarta |
-| 2025 | Participant, Cyber Jawara and CSSC DIY |
+**Project Sentinel (AI Threat Analyst Integration)** &nbsp;·&nbsp; Project Lead & Developer &nbsp;·&nbsp; `Mar 2026 to present`
+- Leading a 5-person student team building a Security Operations Center (SOC) dashboard on **Wazuh SIEM** mapped to **MITRE ATT&CK**.
+- Built the data ingestion pipeline, Node.js API routing, and React.js frontend.
+- Integrated a **locally-run AI threat analyst** module to help summarize and triage raw security alerts without sending sensitive logs to external cloud APIs. &nbsp;[Read more](https://www.linkedin.com/feed/update/urn:li:activity:7486952506011435010/)
+
+**SADAR (Sistem Analisis Kelayakan eDar Rupiah)** &nbsp;·&nbsp; Team Lead & ML Developer &nbsp;·&nbsp; `Aug 2026`
+- Built an offline-capable computer vision system to evaluate physical Rupiah banknote condition using **PyTorch** and **TensorFlow Lite**, paired with a web dashboard.
+- Awarded **2nd Place** (out of 20 teams) at the Cinta, Bangga, Paham Rupiah (CBPR) Creathon, SMK Telkom Purwokerto.
+
+**On-Premise AI & Agentic Prototypes** &nbsp;·&nbsp; Co-Builder &nbsp;·&nbsp; `2026 to present`
+- Exploring local LLM deployment, RAG (Retrieval-Augmented Generation), and structured audit/compliance workflows designed to run on resource-constrained local hardware.
+- Experimenting with step-by-step AI tutoring concepts that guide problem-solving processes rather than just generating final answers.
+
+**IoT Shield** &nbsp;·&nbsp; Infrastructure & Automated Response
+- Built a segmented IoT network lab using **MikroTik**, **ESP32**, **MQTT**, and **Wazuh SIEM** with automated tiered mitigation against simulated network attacks. &nbsp;[Read more](https://www.linkedin.com/feed/update/urn:li:activity:7491359722751541248/)
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## IV. Case Archive
+## III. Tech Stack & Learning Roadmap
 
-| Case | Findings | Evidence |
-| :--- | :------- | :------: |
-| **MBPTL Penetration Testing Lab** | Full legal attack flow: enumeration, exploitation, post-exploitation | [Write-up](https://www.linkedin.com/feed/update/urn:li:activity:7508158467027886080/) |
-| **Merdeka Siber Batch 25** | Black box web app pentest on Zero Bank (simulated banking): XSS and improper input validation, OWASP methodology | [Report](https://www.linkedin.com/in/glenvio-rahardjo/overlay/Position/2890022485/treasury/?profileId=ACoAAF9K3_wBEq8YzIxH2u01twGHWu1He8MpRLk) |
-| **Meta4sec Batch 16** | Final exam assessment of zero.webappsecurity.com: 42 findings from Critical to Informational, including SQL Injection, XSS and Broken Access Control | [Report](https://www.linkedin.com/in/glenvio-rahardjo/overlay/Position/2943732413/treasury/?profileId=ACoAAF9K3_wBEq8YzIxH2u01twGHWu1He8MpRLk) |
-| **IDS Cybersec Academy Batch 1** | Final exam assessment of TokoPakWowo (simulated e-commerce) against OWASP Top 10 2021 and WSTG | [Report](https://www.linkedin.com/in/glenvio-rahardjo/overlay/Position/2882258325/treasury/?profileId=ACoAAF9K3_wBEq8YzIxH2u01twGHWu1He8MpRLk) |
-| **ID-Networkers Bootcamp** | White box pentest of IVMarket (simulated e-commerce) against OWASP Top 10 2021 | [Report](https://www.linkedin.com/in/glenvio-rahardjo/overlay/Position/2882258405/treasury/?profileId=ACoAAF9K3_wBEq8YzIxH2u01twGHWu1He8MpRLk) |
-| **Hack The Box** | IDOR, PCAP analysis, Log4Shell, webshell, credential reuse, privilege escalation | [Cap](https://www.linkedin.com/feed/update/urn:li:activity:7498549651009363968/) · [Unified](https://www.linkedin.com/feed/update/urn:li:activity:7497141702135017472/) · [Oopsie](https://www.linkedin.com/feed/update/urn:li:activity:7496789423829745664/) |
-| **Android App Security** | AndroGoat with MobSF, DIVA analyzed manually with JADX and ADB | [AndroGoat](https://www.linkedin.com/feed/update/urn:li:activity:7500158539882160128/) · [DIVA](https://www.linkedin.com/feed/update/urn:li:activity:7499794963673600001/) |
-| **Responsible Disclosure** | In-scope reports acknowledged by government CSIRTs | [BMKG](https://www.linkedin.com/feed/update/urn:li:activity:7498971872986836992/) · [Cimahi](https://www.linkedin.com/feed/update/urn:li:activity:7503304239981424640/) |
+**AI & Machine Learning (Building & Learning)**<br/>
+`Python` `PyTorch` `TensorFlow Lite` `LLM APIs & Local Inference` `RAG Pipelines` `Prompt & Context Engineering` `AI Agents`
+
+**Backend, Web & Infrastructure**<br/>
+<img src="./assets/badges/python.svg" height="28" alt="Python"/>
+<img src="./assets/badges/nodejs.svg" height="28" alt="Node.js"/>
+<img src="./assets/badges/react.svg" height="28" alt="React"/>
+<img src="./assets/badges/bash.svg" height="28" alt="Bash"/>
+<img src="./assets/badges/linux.svg" height="28" alt="Linux"/>
+<img src="./assets/badges/mikrotik.svg" height="28" alt="MikroTik"/>
+<img src="./assets/badges/wazuh.svg" height="28" alt="Wazuh"/>
+<br/>
+`Laravel` `Docker` `REST APIs` `Git` `Linux Server Administration`
+
+**Security Foundation (Prior Track)**<br/>
+<img src="./assets/badges/burpsuite.svg" height="28" alt="Burp Suite"/>
+<img src="./assets/badges/nmap.svg" height="28" alt="Nmap"/>
+<img src="./assets/badges/nuclei.svg" height="28" alt="Nuclei"/>
+<img src="./assets/badges/ffuf.svg" height="28" alt="ffuf"/>
+<img src="./assets/badges/kalilinux.svg" height="28" alt="Kali Linux"/>
+<img src="./assets/badges/owasp.svg" height="28" alt="OWASP"/>
+
+**Currently Studying**<br/>
+`Vector Databases & Embeddings` `Model Evaluation` `Structured Outputs & Tool Calling` `AI Security & Guardrails` `Mathematics for ML`
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## IV. Security Background & Responsible Disclosure
+
+Before shifting to AI Engineering, I spent my time in offensive and defensive cybersecurity. That background shapes how I think about data privacy, system reliability, and AI safety today:
+
+- **Independent Security Researcher (`Jun 2026 to present`):** Reported valid web vulnerabilities through coordinated disclosure to government CSIRTs (**BMKG-CSIRT**, **RiauCSIRT**, **BandungCSIRT**, **CimahiCSIRT**). &nbsp;[BMKG Proof](https://www.linkedin.com/feed/update/urn:li:activity:7498971872986836992/) &nbsp;·&nbsp; [Cimahi Proof](https://www.linkedin.com/feed/update/urn:li:activity:7503304239981424640/)
+- **Hands-on Labs & CTFs:** Completed web pentesting assessments, Android static/dynamic analysis (MobSF, JADX), and Hack The Box machines.
 
 <div align="center">
+  <!-- Disarankan mengganti salah satu pin repo di masa depan dengan repo proyek AI/ML Anda -->
   <a href="https://github.com/wh1techapel/CyberAtlas"><img src="./profile/pin-cyberatlas.svg" width="32%" alt="CyberAtlas"/></a>
   <a href="https://github.com/wh1techapel/ctf-writeups"><img src="./profile/pin-ctf-writeups.svg" width="32%" alt="ctf-writeups"/></a>
   <a href="https://github.com/wh1techapel/cybersecurity-portfolio"><img src="./profile/pin-cybersecurity-portfolio.svg" width="32%" alt="cybersecurity-portfolio"/></a>
@@ -88,51 +102,27 @@ Still learning. Still getting things wrong. But consistent, and every case gets 
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## V. Instruments of the Trade
+## V. Honors & Certifications
 
-**Offensive**<br/>
-<img src="./assets/badges/burpsuite.svg" height="28" alt="Burp Suite"/>
-<img src="./assets/badges/nmap.svg" height="28" alt="Nmap"/>
-<img src="./assets/badges/nuclei.svg" height="28" alt="Nuclei"/>
-<img src="./assets/badges/ffuf.svg" height="28" alt="ffuf"/>
-<img src="./assets/badges/kalilinux.svg" height="28" alt="Kali Linux"/>
-<img src="./assets/badges/owasp.svg" height="28" alt="OWASP"/>
-<img src="./assets/badges/hackthebox.svg" height="28" alt="Hack The Box"/>
-
-**Defensive & Infrastructure**<br/>
-<img src="./assets/badges/wazuh.svg" height="28" alt="Wazuh"/>
-<img src="./assets/badges/mikrotik.svg" height="28" alt="MikroTik"/>
-<img src="./assets/badges/linux.svg" height="28" alt="Linux"/>
-<img src="./assets/badges/android.svg" height="28" alt="Android"/>
-
-**Code**<br/>
-<img src="./assets/badges/python.svg" height="28" alt="Python"/>
-<img src="./assets/badges/bash.svg" height="28" alt="Bash"/>
-<img src="./assets/badges/nodejs.svg" height="28" alt="Node.js"/>
-<img src="./assets/badges/react.svg" height="28" alt="React"/>
-
-**Methods I actually use**<br/>
-`OWASP Top 10` `XSS` `SQL Injection` `Broken Access Control` `IDOR` `Recon & OSINT` `Vulnerability Assessment` `Manual Validation` `Technical Reporting`
-
-**Currently sharpening**<br/>
-`Linux Privilege Escalation` `Cryptography` `Binary Analysis` `Network Protocols`
+| Year | Record |
+| :--: | :----- |
+| 2026 | **2nd Place**, Cinta, Bangga, Paham Rupiah (CBPR) Creathon — *Project SADAR (Offline ML)* |
+| 2026 | **3rd Place**, LKS Cyber Security, Kabupaten Banyumas &nbsp;·&nbsp; [Post](https://lnkd.in/p/eSdyEZrs) |
+| 2026 | **Top 1 Best Student**, Meta4sec "Are You Ready to Be a Pentester?" Batch 16 &nbsp;·&nbsp; [Post](https://lnkd.in/p/esPPEPzs) |
+| 2026 | **Certificate of Excellence**, Merdeka Siber Red Teaming & Offensive Security Batch 25 &nbsp;·&nbsp; [Post](https://lnkd.in/p/e5ga4WyX) |
+| 2026 | **Certificates of Appreciation**, RiauCSIRT, BandungCSIRT, CimahiCSIRT, BMKG-CSIRT |
+| 2025 | **Top 10 Finalist**, Piala Gubernur Jawa Tengah Cyber Security |
+| 2025 | **Top 21**, CSSC Amikom Yogyakarta |
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## VI. Training Grounds
+## VI. Beyond the Terminal
 
-- **Meta4sec** · "Are You Ready to Be a Pentester?" Batch 16 · Web App Pentesting & Bug Bounty
-- **Merdeka Siber** · Red Teaming & Offensive Security Batch 25
-- **IDS Cybersecurity Academy** · Batch 1
-- **ID-Networkers (IDN.ID)** · Cybersecurity Bootcamp Scholarship
-
-## VII. Beyond the Terminal
-
-Brand Ambassador of SMK Telkom Purwokerto &nbsp;·&nbsp; OSIS, Democracy & Human Rights division &nbsp;·&nbsp; Head of Committee, MPLS 33rd cohort &nbsp;·&nbsp; Podcast division, Stematel Reader
+Student Brand Ambassador of SMK Telkom Purwokerto &nbsp;·&nbsp; OSIS (Democracy & Human Rights division) &nbsp;·&nbsp; Head of Committee, MPLS 33rd Cohort &nbsp;·&nbsp; Podcast Division, Stematel Reader
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## VIII. Activity Ledger
+## VII. Activity Ledger
 
 <div align="center">
   <img src="./profile/stats.svg" width="49%" alt="GitHub stats"/>
@@ -146,5 +136,5 @@ Brand Ambassador of SMK Telkom Purwokerto &nbsp;·&nbsp; OSIS, Democracy & Human
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="The case remains open."/>
+  <img src="./assets/footer.svg" width="100%" alt="Still building, still learning."/>
 </div>
