@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
-<defs>
-  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#C00C1C" stop-opacity="0"/><stop offset=".5" stop-color="#57393E"/><stop offset="1" stop-color="#C00C1C" stop-opacity="0"/></linearGradient>
-  <radialGradient id="s"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#E80014"/><stop offset="1" stop-color="#E80014" stop-opacity="0"/></radialGradient>
-</defs>
-<style>.spark{animation:m 5s cubic-bezier(.6,0,.4,1) infinite}@keyframes m{0%{transform:translateX(-80px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(1280px);opacity:0}}</style>
-<rect x="0" y="11.5" width="1200" height="1" fill="url(#l)"/>
-<g transform="translate(600.0 12)"><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)" fill="#0A0204" stroke="#C00C1C" stroke-width="1.2"/><circle r="1.8" fill="#E80014"/></g>
-<g class="spark"><ellipse cx="0" cy="12" rx="40" ry="4" fill="url(#s)"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="24" viewBox="0 0 960 24" role="img" aria-labelledby="title desc">
+  <title id="title">Section divider</title>
+  <desc id="desc">A quiet blue and warm gray editorial rule.</desc>
+<path d="M0 12H960" stroke="#E3E3D3"/><rect y="10" width="48" height="4" fill="#1D71B8"/><rect x="52" y="10" width="8" height="4" fill="#36A9D1"/>
 </svg>

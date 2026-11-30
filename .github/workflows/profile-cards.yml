@@ -2,76 +2,50 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "0 0 * * *" # every day at 07:00 WIB
+    - cron: "0 0 * * *" # Every day at 07:00 WIB
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - ".github/workflows/profile-cards.yml"
+      - "scripts/update_profile.py"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
-      - name: Prepare output folder
-        run: mkdir -p profile
-
-      - name: Stats card
-        uses: stats-organization/github-readme-stats-action@v2
+      - uses: actions/setup-python@v5
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=issues&line_height=24&card_width=380&custom_title=Activity%20Ledger&bg_color=135,180C0F,0A0204&title_color=E80014&icon_color=C09EA9&text_color=ECD9DF&ring_color=C00C1C&border_color=3D2226&border_radius=12
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          python-version: "3.12"
 
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&card_width=380&custom_title=Weapons%20of%20Choice&bg_color=135,180C0F,0A0204&title_color=E80014&text_color=ECD9DF&border_color=3D2226&border_radius=12
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate cards from public repositories
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python scripts/update_profile.py
 
-      - name: Pin CyberAtlas
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=CyberAtlas&bg_color=135,180C0F,0A0204&title_color=E80014&icon_color=C09EA9&text_color=ECD9DF&border_color=3D2226&border_radius=12
-          path: profile/pin-cyberatlas.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validate local profile assets
+        run: python scripts/validate_profile.py
 
-      - name: Pin ctf-writeups
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=ctf-writeups&bg_color=135,180C0F,0A0204&title_color=E80014&icon_color=C09EA9&text_color=ECD9DF&border_color=3D2226&border_radius=12
-          path: profile/pin-ctf-writeups.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin cybersecurity-portfolio
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=cybersecurity-portfolio&bg_color=135,180C0F,0A0204&title_color=E80014&icon_color=C09EA9&text_color=ECD9DF&border_color=3D2226&border_radius=12
-          path: profile/pin-cybersecurity-portfolio.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Crimson snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg?color_snake=#E80014&color_dots=#180C0F,#3D2226,#6A4951,#8F6774,#C09EA9
-
-      - name: Commit cards
+      - name: Commit updated cards
         run: |
+          git add profile/stats.svg profile/top-langs.svg
+          if git diff --cached --quiet; then
+            echo "Profile cards are unchanged."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "chore: update profile cards" || exit 0
+          git commit -m "chore: update public profile cards"
           git push
