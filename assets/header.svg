@@ -1,137 +1,18 @@
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1080"
-     height="375"
-     viewBox="0 0 720 250">
-
-  <title>Glenvio Regalito Rahardjo — Personal Workspace</title>
-
-  <defs>
-    <clipPath id="canvas">
-      <rect width="720" height="250" rx="8"/>
-    </clipPath>
-  </defs>
-
-  <g clip-path="url(#canvas)">
-
-    <!-- Canvas -->
-    <rect width="720" height="250" fill="#FFFFF1"/>
-    <rect width="720" height="8" fill="#1D71B8"/>
-
-    <!-- Editorial labels -->
-    <g font-family="Arial, Helvetica, sans-serif"
-       fill="#313234">
-
-      <text x="35" y="42"
-            font-size="10"
-            font-weight="700"
-            letter-spacing="2">
-        PERSONAL WORKSPACE / 2026
-      </text>
-
-      <text x="685" y="42"
-            text-anchor="end"
-            font-family="monospace"
-            font-size="9">
-        FIG. 01 - WORK IN PROGRESS
-      </text>
-
-      <!-- Primary heading -->
-      <text x="33" y="98"
-            font-size="48"
-            font-weight="800"
-            letter-spacing="-2">
-        Still learning.
-      </text>
-
-      <text x="33" y="151"
-            font-size="48"
-            font-weight="800"
-            letter-spacing="-2"
-            fill="#1D71B8">
-        Always building.
-      </text>
-
-      <!-- Identity -->
-      <text x="36" y="188"
-            font-size="13"
-            font-weight="700">
-        GLENVIO REGALITO RAHARDJO
-      </text>
-
-      <text x="36" y="210"
-            font-size="11">
-        Aspiring AI Engineer / Security-minded Builder
-      </text>
-
-    </g>
-
-    <!-- Digital workspace illustration -->
-    <g transform="translate(495 59)">
-
-      <!-- Back of folder -->
-      <path
-        d="M0 16
-           Q0 5 12 5
-           H57
-           L76 28
-           H174
-           Q186 28 186 40
-           V142
-           H0 Z"
-        fill="#1D71B8"/>
-
-      <!-- Document -->
-      <rect x="12" y="44"
-            width="162" height="91"
-            fill="#E3E3D3"/>
-
-      <rect x="12" y="44"
-            width="162" height="26"
-            fill="#FFFFF1"/>
-
-      <!-- Front of folder -->
-      <path
-        d="M-5 84
-           H191
-           V142
-           Q191 153 180 153
-           H6
-           Q-5 153 -5 142 Z"
-        fill="#36A9E1"/>
-
-      <!-- Connected intelligence -->
-      <g stroke="#FFFFF1"
-         stroke-width="2"
-         stroke-linecap="round"
-         stroke-linejoin="round">
-
-        <path
-          d="M45 115
-             L78 98
-             L116 129
-             L149 105
-             M78 98
-             L149 105"
-          fill="none"/>
-
-        <g fill="#FFFFF1" stroke="none">
-          <circle cx="45" cy="115" r="4"/>
-          <circle cx="78" cy="98" r="4"/>
-          <circle cx="116" cy="129" r="4"/>
-          <circle cx="149" cy="105" r="4"/>
-        </g>
-
-      </g>
-
-    </g>
-
-    <!-- Editorial divider -->
-    <path d="M35 232 H685"
-          stroke="#313234"
-          stroke-opacity="0.2"
-          stroke-width="1"/>
-
-  </g>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+  <title id="title">Still learning. Always building.</title>
+  <desc id="desc">Glenvio Regalito Rahardjo. Aspiring AI Engineer · Security-minded Builder. An ivory editorial workspace with a blue retro digital folder.</desc>
+<rect x="0.5" y="0.5" width="959" height="379" rx="4" fill="#FCFCEE" stroke="#E3E3D3"/><rect x="1" y="1" width="958" height="6" fill="#1D71B8"/><text x="40" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#1D71B8" letter-spacing="1">GLENVIO / PERSONAL WORKSPACE</text><text x="920" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#313234" text-anchor="end">FIELD NOTES · 01</text><path d="M40 57H920" stroke="#E3E3D3"/><text x="37" y="142" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#313234" letter-spacing="-2.5">Still learning.</text><text x="37" y="218" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#1D71B8" letter-spacing="-2.5">Always building.</text><text x="40" y="259" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#313234" >Glenvio Regalito Rahardjo</text><text x="40" y="290" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#313234" >Aspiring AI Engineer · Security-minded Builder</text><g transform="translate(650 77) scale(0.94)" aria-hidden="true">
+    <path d="M12 32H28V16H104V32H120V48H244V64H260V212H244V228H28V212H12Z" fill="#313234"/>
+    <path d="M0 20H16V4H92V20H108V36H232V52H248V200H232V216H16V200H0Z" fill="#1D71B8"/>
+    <rect x="22" y="57" width="204" height="120" fill="#E3E3D3" stroke="#313234" stroke-width="2"/>
+    <rect x="34" y="43" width="180" height="126" fill="#FCFCEE" stroke="#313234" stroke-width="2"/>
+    <path d="M34 70H214" stroke="#E3E3D3" stroke-width="2"/>
+    <text x="46" y="61" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#1D71B8" >experiment_01.py</text>
+    <path d="M50 89H116M50 101H180M50 113H149" stroke="#1D71B8" stroke-width="3"/>
+    <path d="M0 125H248V200H232V216H16V200H0Z" fill="#36A9D1" stroke="#313234" stroke-width="2"/>
+    <path d="M16 140H232" stroke="#FCFCEE" stroke-width="2"/>
+    <rect x="20" y="159" width="104" height="30" fill="#FCFCEE"/>
+    <text x="31" y="179" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#313234" >BUILD / 01</text>
+    <path d="M192 172H220M206 158V186" stroke="#313234" stroke-width="3"/>
+  </g><path d="M40 324H920" stroke="#E3E3D3"/><text x="40" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#313234" letter-spacing="1">CURIOSITY → EXPERIMENT → REFLECTION</text><text x="920" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#1D71B8" text-anchor="end">A WORK IN PROGRESS</text>
 </svg>
