@@ -1,18 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
   <title id="title">Still learning. Always building.</title>
   <desc id="desc">Glenvio Regalito Rahardjo. Aspiring AI Engineer · Security-minded Builder. An ivory editorial workspace with a blue retro digital folder.</desc>
+<style>
+.folder-shell { transform-box: fill-box; transform-origin: 50% 80%; animation: folder-breathe 6s cubic-bezier(.45,0,.55,1) infinite; }
+.folder-paper { transform-box: fill-box; transform-origin: 50% 100%; animation: paper-lift 6s cubic-bezier(.45,0,.55,1) -1.2s infinite; }
+.rail-flow { animation: rail-travel 12s cubic-bezier(.45,0,.55,1) infinite; }
+@keyframes folder-breathe {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(-.6deg); }
+}
+@keyframes paper-lift {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(-1.2deg); }
+}
+@keyframes rail-travel {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(740px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion { animation: none !important; transform: none !important; }
+}
+</style>
+
 <rect x="0.5" y="0.5" width="959" height="379" rx="4" fill="#FCFCEE" stroke="#E3E3D3"/><rect x="1" y="1" width="958" height="6" fill="#1D71B8"/><text x="40" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#1D71B8" letter-spacing="1">GLENVIO / PERSONAL WORKSPACE</text><text x="920" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#313234" text-anchor="end">FIELD NOTES · 01</text><path d="M40 57H920" stroke="#E3E3D3"/><text x="37" y="142" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#313234" letter-spacing="-2.5">Still learning.</text><text x="37" y="218" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#1D71B8" letter-spacing="-2.5">Always building.</text><text x="40" y="259" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#313234" >Glenvio Regalito Rahardjo</text><text x="40" y="290" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#313234" >Aspiring AI Engineer · Security-minded Builder</text><g transform="translate(650 77) scale(0.94)" aria-hidden="true">
     <path d="M12 32H28V16H104V32H120V48H244V64H260V212H244V228H28V212H12Z" fill="#313234"/>
+    <g class="motion folder-shell">
     <path d="M0 20H16V4H92V20H108V36H232V52H248V200H232V216H16V200H0Z" fill="#1D71B8"/>
+    <g class="motion folder-paper">
     <rect x="22" y="57" width="204" height="120" fill="#E3E3D3" stroke="#313234" stroke-width="2"/>
     <rect x="34" y="43" width="180" height="126" fill="#FCFCEE" stroke="#313234" stroke-width="2"/>
     <path d="M34 70H214" stroke="#E3E3D3" stroke-width="2"/>
     <text x="46" y="61" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#1D71B8" >experiment_01.py</text>
     <path d="M50 89H116M50 101H180M50 113H149" stroke="#1D71B8" stroke-width="3"/>
+    </g>
     <path d="M0 125H248V200H232V216H16V200H0Z" fill="#36A9D1" stroke="#313234" stroke-width="2"/>
     <path d="M16 140H232" stroke="#FCFCEE" stroke-width="2"/>
     <rect x="20" y="159" width="104" height="30" fill="#FCFCEE"/>
     <text x="31" y="179" font-family="Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#313234" >BUILD / 01</text>
     <path d="M192 172H220M206 158V186" stroke="#313234" stroke-width="3"/>
-  </g><path d="M40 324H920" stroke="#E3E3D3"/><text x="40" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#313234" letter-spacing="1">CURIOSITY → EXPERIMENT → REFLECTION</text><text x="920" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#1D71B8" text-anchor="end">A WORK IN PROGRESS</text>
+    </g>
+  </g><path d="M40 324H920" stroke="#E3E3D3"/><g class="motion rail-flow" aria-hidden="true"><rect x="40" y="322.5" width="88" height="3" rx="1.5" fill="#1D71B8"/><rect x="132" y="322.5" width="18" height="3" rx="1.5" fill="#36A9D1"/></g><text x="40" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#313234" letter-spacing="1">CURIOSITY → EXPERIMENT → REFLECTION</text><text x="920" y="352" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#1D71B8" text-anchor="end">A WORK IN PROGRESS</text>
 </svg>

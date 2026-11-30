@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="225" viewBox="0 0 600 225" role="img" aria-labelledby="title desc">
+  <title id="title">Build with curiosity. Learn with humility.</title>
+  <desc id="desc">A work in progress, by design.</desc>
+<rect x="0.5" y="0.5" width="599" height="224" rx="4" fill="#FCFCEE" stroke="#E3E3D3"/><rect x="1" y="1" width="6" height="223" fill="#1D71B8"/><rect class="motion spine-flow" x="1" y="14" width="6" height="32" rx="1" fill="#36A9D1" aria-hidden="true"/><text x="26" y="39" font-family="Consolas, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#1D71B8" >END OF NOTES / BACK TO BUILDING</text><text x="24" y="96" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#313234" >Build with curiosity.</text><text x="24" y="140" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#313234" >Learn with humility.</text><text x="26" y="192" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#313234" >A work in progress, by design.</text>
+</svg>

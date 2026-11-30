@@ -12,11 +12,23 @@ The profile is a personal engineering workspace for a final-year student transit
 | Warm gray | `#E3E3D3` | Borders, panel bars, paper layers |
 | Graphite | `#313234` | Body copy, outlines, folder shadow |
 
-SVG typography uses Arial/Helvetica for editorial text and Consolas/Liberation Mono for code and labels. Native Markdown inherits GitHub's typography. No remote fonts, image services, CSS frameworks, scripts in SVG, or animation are required.
+SVG typography uses Arial/Helvetica for editorial text and Consolas/Liberation Mono for code and labels. Native Markdown inherits GitHub's typography. No remote fonts, image services, CSS frameworks, or scripts in SVG are required. Motion is contained in local SVG CSS.
 
 Use a 4 px spacing basis. Desktop panels use a 960-unit canvas with 40-unit header margins. Compact variants have a 600-unit canvas, larger relative type, and stacked content. GitHub `<picture>` selects these variants below 600 px. The static ivory canvas and graphite/blue text remain readable in both GitHub themes. Sky blue is for illustration, not small text on ivory.
 
 Keep the intro panel valid Python-inspired notation, without shell prompts or typing effects. Keep text as real SVG text with accessible titles, descriptions, and meaningful README alternatives. All major panels use explicit viewBox values and intrinsic dimensions.
+
+## Motion system
+
+Motion belongs to existing layout elements. The folder gently settles and lifts its paper, the header rule and section dividers carry small blue markers, the Python panel has a reading guide, and the footer's margin carries a sky-blue accent. Headlines, body copy, and statistics remain stationary and fully visible.
+
+Use a six-second folder cycle, twelve-second editorial/reading cycles, and an eight-second footer cycle. Cubic-bezier easing `.45,0,.55,1` provides smooth reversals without jump cuts. Keep the folder's placement transform on its outer group and animate nested groups, so mobile and desktop positions stay intact.
+
+Every animated SVG includes `prefers-reduced-motion: reduce`, which removes motion when the SVG is viewed directly. The README also uses `<picture>` to select explicit `-still.svg` variants when reduced motion is enabled, including compact variants on mobile. This handles image contexts that do not forward the motion preference into embedded SVG CSS. There are no JavaScript, SMIL elements, remote resources, opacity-based text reveals, or layout shifts. The loop is decorative and communicates no essential information.
+
+When editing an animated asset, regenerate its `-still.svg` sibling by removing its `<style>` block and the immediately following whitespace. The validator checks that both compositions stay identical, and rejects animated SVGs without reduced-motion handling.
+
+Validate animation at sampled points throughout its cycle, with both ordinary and reduced motion. Also verify it in SVG image elements, as used by GitHub. CSS transform reference boxes follow the [MDN transform-box reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-box), and the static fallback follows the [MDN reduced-motion reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion).
 
 ## Content and evidence
 
