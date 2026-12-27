@@ -1,5 +1,5 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Glenvio Regalito Rahardjo. AI engineer, in bloom. A stage curtain opens and Red Rose from Silver Palace leaps in, lands before a rose, and two short shotguns salute behind her. Thorns and eight blooms rise in a finale."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Glenvio Regalito Rahardjo. AI engineer, in bloom. A stage curtain opens and a silhouette dancer with two short shotguns leaps in, lands, spins before a red rose and jumps again as thorns and eight blooms rise."></picture>
 </p>
 
 Hi, I'm Glen. I study computer networking at SMK Telkom Purwokerto in Indonesia, and I'm currently an intern at Matoaka. I started in cybersecurity. Now I'm working toward becoming an AI engineer who builds tools people can use and thinks about security from the start.
@@ -49,4 +49,4 @@ I write Python and Rust, and I'm learning to run LLMs locally.
 
 [LinkedIn](https://www.linkedin.com/in/glenvio-rahardjo) · [Repositories](https://github.com/wh1techapel?tab=repositories)
 
-<sub>Theme inspired by Red Rose from Silver Palace. Character artwork belongs to Elementa and Silver Studio. Unofficial, non-commercial fan use.</sub>
+<sub>Theme inspired by Red Rose from Silver Palace.</sub>
