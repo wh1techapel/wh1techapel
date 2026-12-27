@@ -1,5 +1,5 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Glenvio Regalito Rahardjo. AI engineer, in bloom. A single shot crosses the banner and a red rose opens where it lands."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Glenvio Regalito Rahardjo. AI engineer, in bloom. A stage curtain opens, two short shotguns fire into a red rose, then thorns and eight blooms rise in a finale."></picture>
 </p>
 
 Hi, I'm Glen. I study computer networking at SMK Telkom Purwokerto in Indonesia, and I'm currently an intern at Matoaka. I started in cybersecurity. Now I'm working toward becoming an AI engineer who builds tools people can use and thinks about security from the start.
